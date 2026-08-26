@@ -20,7 +20,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -e
-          REPOS=("skill" "solar" "nav" "newsnow" "ai-trend-publish" "api-token")
+          REPOS=("skill" "antinet" "ai-trend-publish" "nav" "api-token" "solar" "newsnow" "agent-pay")
           echo "[" > stats.json
           FIRST=1
           MD_BLOCK="| 仓库 | ⭐ Stars | 🍴 Forks | 📋 Issues | 🕐 Last Push |\n|---|---|---|---|---|"
@@ -41,11 +41,10 @@ jobs:
             "open_issues": $ISSUES,
             "last_push": "$PUSHED"
           }
-          EOF
+EOF
             MD_BLOCK="${MD_BLOCK}\n| [\`$repo\`](https://github.com/anbeime/$repo) | $STARS | $FORKS | $ISSUES | $PUSHED |"
           done
           echo "]" >> stats.json
-          # 把表格写入临时文件
           printf "%b" "$MD_BLOCK" > stats_table.md
           echo "" >> stats_table.md
           echo "" >> stats_table.md
