@@ -58,16 +58,16 @@
 <!-- STATS:START -->
 | 仓库 | ⭐ Stars | 🍴 Forks | 📋 Issues | 🕐 Last Push |
 |---|---|---|---|---|
-| [`skill`](https://github.com/anbeime/skill) | 5773 | 555 | 14 | 2026-08-26 |
-| [`antinet`](https://github.com/anbeime/antinet) | 1 | 0 | 0 | 2026-08-26 |
+| [`skill`](https://github.com/anbeime/skill) | 5773 | 557 | 14 | 2026-08-26 |
+| [`antinet`](https://github.com/anbeime/antinet) | 1 | 0 | 0 | 2026-08-24 |
 | [`ai-trend-publish`](https://github.com/anbeime/ai-trend-publish) | 18 | 5 | 1 | 2026-08-26 |
 | [`nav`](https://github.com/anbeime/nav) | 1 | 1 | 0 | 2026-08-26 |
 | [`api-token`](https://github.com/anbeime/api-token) | 13 | 4 | 1 | 2026-07-09 |
 | [`solar`](https://github.com/anbeime/solar) | 0 | 0 | 0 | 2026-08-26 |
 | [`newsnow`](https://github.com/anbeime/newsnow) | 0 | 0 | 0 | 2026-06-17 |
-| [`agent-pay`](https://github.com/anbeime/agent-pay) | 2 | 0 | 0 | 2026-08-26 |
+| [`agent-pay`](https://github.com/anbeime/agent-pay) | 2 | 0 | 0 | 2026-03-01 |
 
-_最近更新：2026-08-26 03:20 UTC_
+_最近更新：2026-08-26 03:25 UTC_
 <!-- STATS:END -->
 
 ---
