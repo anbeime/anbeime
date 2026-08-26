@@ -38,14 +38,14 @@
 <!-- STATS:START -->
 | 仓库 | ⭐ Stars | 🍴 Forks | 📋 Issues | 🕐 Last Push |
 |---|---|---|---|---|
-| [`skill`](https://github.com/anbeime/skill) | 5724 | 553 | 14 | 2026-08-24 |
-| [`solar`](https://github.com/anbeime/solar) | 0 | 0 | 0 | 2026-08-25 |
+| [`skill`](https://github.com/anbeime/skill) | 5767 | 555 | 14 | 2026-08-25 |
+| [`solar`](https://github.com/anbeime/solar) | 0 | 0 | 0 | 2026-08-26 |
 | [`nav`](https://github.com/anbeime/nav) | 1 | 1 | 0 | 2026-06-17 |
 | [`newsnow`](https://github.com/anbeime/newsnow) | 0 | 0 | 0 | 2026-06-17 |
-| [`ai-trend-publish`](https://github.com/anbeime/ai-trend-publish) | 16 | 5 | 1 | 2026-08-25 |
+| [`ai-trend-publish`](https://github.com/anbeime/ai-trend-publish) | 18 | 5 | 1 | 2026-08-26 |
 | [`api-token`](https://github.com/anbeime/api-token) | 13 | 4 | 1 | 2026-07-09 |
 
-_最近更新：2026-08-25 01:36 UTC_
+_最近更新：2026-08-26 01:40 UTC_
 <!-- STATS:END -->
 
 ---
