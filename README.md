@@ -20,7 +20,7 @@
 
 ## 🌐 站群矩阵 · `*.miyucaicai.cn`
 
-> 一个主域、14 个垂直站点、统一 GEO 投喂体系。每个仓库都配齐了 `llms.txt` / `llms-full.txt` / `robots.txt`（26 AI 爬虫白名单） / `sitemap.xml`，让 ChatGPT / Claude / Perplexity / 文心一言 / 通义 / Kimi 都能高效收录。
+> 一个主域、14 个垂直站点、统一 GEO 投喂体系。核心站点（AI 导航 / 技能商店 / 光储地图 / 热榜）已部署 `llms.txt`，方便 ChatGPT / Claude / Perplexity / 文心一言 / 通义 / Kimi 收录；其余站点正按优先级补齐。
 
 ### 🚀 核心产品
 
