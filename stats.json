@@ -1,49 +1,72 @@
 [
-{
-  "repo": "skill",
-  "stars": 5767,
-  "forks": 555,
-  "open_issues": 14,
-  "last_push": "2026-08-25"
-}
-,
-{
-  "repo": "solar",
-  "stars": 0,
-  "forks": 0,
-  "open_issues": 0,
-  "last_push": "2026-08-26"
-}
-,
-{
-  "repo": "nav",
-  "stars": 1,
-  "forks": 1,
-  "open_issues": 0,
-  "last_push": "2026-06-17"
-}
-,
-{
-  "repo": "newsnow",
-  "stars": 0,
-  "forks": 0,
-  "open_issues": 0,
-  "last_push": "2026-06-17"
-}
-,
-{
-  "repo": "ai-trend-publish",
-  "stars": 18,
-  "forks": 5,
-  "open_issues": 1,
-  "last_push": "2026-08-26"
-}
-,
-{
-  "repo": "api-token",
-  "stars": 13,
-  "forks": 4,
-  "open_issues": 1,
-  "last_push": "2026-07-09"
-}
+  {
+    "repo": "skill",
+    "stars": 10250,
+    "forks": 900,
+    "open_issues": 46,
+    "last_push": "2026-12-07"
+  },
+  {
+    "repo": "antinet",
+    "stars": 6,
+    "forks": 0,
+    "open_issues": 0,
+    "last_push": "2026-09-09"
+  },
+  {
+    "repo": "ai-trend-publish",
+    "stars": 26,
+    "forks": 9,
+    "open_issues": 1,
+    "last_push": "2026-12-06"
+  },
+  {
+    "repo": "nav",
+    "stars": 4,
+    "forks": 1,
+    "open_issues": 0,
+    "last_push": "2026-10-26"
+  },
+  {
+    "repo": "api-token",
+    "stars": 17,
+    "forks": 5,
+    "open_issues": 1,
+    "last_push": "2026-11-29"
+  },
+  {
+    "repo": "solar",
+    "stars": 1,
+    "forks": 0,
+    "open_issues": 1,
+    "last_push": "2026-11-21"
+  },
+  {
+    "repo": "newsnow",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "last_push": "2026-06-17"
+  },
+  {
+    "repo": "agent-pay",
+    "stars": 2,
+    "forks": 0,
+    "open_issues": 0,
+    "last_push": "2026-03-01"
+  },
+  {
+    "repo": "stock",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "last_push": "2026-12-05"
+  },
+  {
+    "repo": "zhiyi-site",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "last_push": "2026-08-30"
+  }
 ]

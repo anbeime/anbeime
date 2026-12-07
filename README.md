@@ -26,13 +26,13 @@
 
 | 站点 | 仓库 | 说明 |
 |---|---|---|
-| [ai123.miyucaicai.cn](https://ai123.miyucaicai.cn) | [`nav`](https://github.com/anbeime/nav) | 640+ AI 工具导航 · GEO 智链 |
-| [skill.miyucaicai.cn](https://skill.miyucaicai.cn) | [`skill`](https://github.com/anbeime/skill) | 416+ 精选技能包商店 |
-| [solar.miyucaicai.cn](https://solar.miyucaicai.cn) | [`solar`](https://github.com/anbeime/solar) | 全国光伏储能项目 AI 地图 |
-| [top.miyucaicai.cn](https://top.miyucaicai.cn) | [`newsnow`](https://github.com/anbeime/newsnow) | 65 数据源实时热榜聚合 |
+| [skill.miyucaicai.cn](https://skill.miyucaicai.cn) | [`skill`](https://github.com/anbeime/skill) | AI 技能商店 · 96 个本地精选 + 上万 GitHub 技能索引（10.2k★） |
+| [zhiyi.miyucaicai.cn](https://zhiyi.miyucaicai.cn) | [`zhiyi-site`](https://github.com/anbeime/zhiyi-site) · [`antinet`](https://github.com/anbeime/antinet) | 知易 · 多模型智能知识管家，四色卡片 + 端侧 NPU |
+| [solar.miyucaicai.cn](https://solar.miyucaicai.cn) | [`solar`](https://github.com/anbeime/solar) | 全国光伏储能项目 AI 地图（990 项目 / 72.3GW） |
+| [top.miyucaicai.cn](https://top.miyucaicai.cn) | [`newsnow`](https://github.com/anbeime/newsnow) | 多数据源实时热榜聚合 |
 | [mp.miyucaicai.cn](https://mp.miyucaicai.cn) | [`ai-trend-publish`](https://github.com/anbeime/ai-trend-publish) | AI 资讯多平台智能分发 |
-| [stock.miyucaicai.cn](https://stock.miyucaicai.cn) | — | 股票辅助决策（立案/实控人/龙虎榜） |
-| [ai123.miyucaicai.cn](https://ai123.miyucaicai.cn) | [`antinet`](https://github.com/anbeime/antinet) | 知易 · 多模型智能知识管家 |
+| [stock.miyucaicai.cn](https://stock.miyucaicai.cn) | [`stock`](https://github.com/anbeime/stock) | 股票辅助决策（立案/实控人/股东/龙虎榜）+ AI 智能分析 |
+| [ai123.miyucaicai.cn](https://ai123.miyucaicai.cn) | [`nav`](https://github.com/anbeime/nav) | 900+ AI 工具导航 · GEO 智链 |
 
 ### ⚡ 效率 & 知识工具
 
@@ -58,16 +58,18 @@
 <!-- STATS:START -->
 | 仓库 | ⭐ Stars | 🍴 Forks | 📋 Issues | 🕐 Last Push |
 |---|---|---|---|---|
-| [`skill`](https://github.com/anbeime/skill) | 5773 | 557 | 14 | 2026-08-26 |
-| [`antinet`](https://github.com/anbeime/antinet) | 1 | 0 | 0 | 2026-08-24 |
-| [`ai-trend-publish`](https://github.com/anbeime/ai-trend-publish) | 18 | 5 | 1 | 2026-08-26 |
-| [`nav`](https://github.com/anbeime/nav) | 1 | 1 | 0 | 2026-08-26 |
-| [`api-token`](https://github.com/anbeime/api-token) | 13 | 4 | 1 | 2026-07-09 |
-| [`solar`](https://github.com/anbeime/solar) | 0 | 0 | 0 | 2026-08-26 |
+| [`skill`](https://github.com/anbeime/skill) | 10250 | 900 | 46 | 2026-12-07 |
+| [`antinet`](https://github.com/anbeime/antinet) | 6 | 0 | 0 | 2026-09-09 |
+| [`ai-trend-publish`](https://github.com/anbeime/ai-trend-publish) | 26 | 9 | 1 | 2026-12-06 |
+| [`nav`](https://github.com/anbeime/nav) | 4 | 1 | 0 | 2026-10-26 |
+| [`api-token`](https://github.com/anbeime/api-token) | 17 | 5 | 1 | 2026-11-29 |
+| [`solar`](https://github.com/anbeime/solar) | 1 | 0 | 1 | 2026-11-21 |
 | [`newsnow`](https://github.com/anbeime/newsnow) | 0 | 0 | 0 | 2026-06-17 |
 | [`agent-pay`](https://github.com/anbeime/agent-pay) | 2 | 0 | 0 | 2026-03-01 |
+| [`stock`](https://github.com/anbeime/stock) | 0 | 0 | 0 | 2026-12-05 |
+| [`zhiyi-site`](https://github.com/anbeime/zhiyi-site) | 0 | 0 | 0 | 2026-08-30 |
 
-_最近更新：2026-08-26 03:25 UTC_
+_最近更新：2026-12-07 03:24 UTC_
 <!-- STATS:END -->
 
 ---
@@ -76,9 +78,10 @@ _最近更新：2026-08-26 03:25 UTC_
 
 - **GEO（生成式引擎优化）**：让 AI 助手准确引用我的内容，把每个站点变成 AI 答案的来源
 - **站群矩阵开发**：用最少的运维成本服务多个垂直领域，统一 GEO 投喂 + 自动部署
-- **能源 × AI**：南方电网背景，深耕光伏储能数据可视化
+- **能源 × AI**：光伏储能数据可视化 + 光储智脑本地运营官
 - **公众号自动化**：TOPGO智能AI123 / 光伏储能 / 股票量化投资 三号矩阵 + RPA + LLM 全自动选题排版
-- **Agent 技能生态**：416+ 原创技能包，覆盖文档处理、内容创作、编程开发、自动化工作流
+- **Agent 技能生态**：96 个本地精选技能 + 上万 GitHub 技能索引，覆盖文档处理、内容创作、编程开发、自动化工作流
+- **股票量化**：多市场 AI 决策仪表盘 + 回测 + Agent 策略问股（`anbeime/stock`）
 
 ---
 
@@ -91,6 +94,9 @@ _最近更新：2026-08-26 03:25 UTC_
 </a>
 <a href="https://ai123.miyucaicai.cn">
   <img src="https://img.shields.io/badge/AI导航-ai123.miyucaicai.cn-green?style=for-the-badge" alt="AI导航"/>
+</a>
+<a href="https://stock.miyucaicai.cn">
+  <img src="https://img.shields.io/badge/股票决策-stock.miyucaicai.cn-red?style=for-the-badge" alt="股票决策"/>
 </a>
 <a href="https://solar.miyucaicai.cn">
   <img src="https://img.shields.io/badge/光伏储能-solar.miyucaicai.cn-orange?style=for-the-badge" alt="光伏储能"/>
@@ -109,5 +115,5 @@ _最近更新：2026-08-26 03:25 UTC_
 ---
 
 <div align="center">
-  <sub>本页面由 GitHub Actions 自动维护 · 让 AI 帮你管 GitHub 主页</sub>
+  <sub>本页面由 GitHub Actions 自动维护 · 统计表每日刷新 · 让 AI 帮你管 GitHub 主页</sub>
 </div>

@@ -20,7 +20,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -e
-          REPOS=("skill" "antinet" "ai-trend-publish" "nav" "api-token" "solar" "newsnow" "agent-pay")
+          REPOS=("skill" "antinet" "ai-trend-publish" "nav" "api-token" "solar" "newsnow" "agent-pay" "stock" "zhiyi-site")
           echo "[" > stats.json
           FIRST=1
           MD_BLOCK="| 仓库 | ⭐ Stars | 🍴 Forks | 📋 Issues | 🕐 Last Push |\n|---|---|---|---|---|"
